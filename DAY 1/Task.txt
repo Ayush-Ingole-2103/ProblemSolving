@@ -1,3 +1,0 @@
-Task-> WAP to accept three paper marks and calculate total marks, 
-percentage and display and check if percentage is greater then 
-equal to 65 and gender is male so he is eliginle else not eligible

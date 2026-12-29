@@ -1,0 +1,8 @@
+Task-1 Day 1-> WAP to accept three paper marks and calculate total marks, 
+percentage and display and check if percentage is greater then 
+equal to 65 and gender is male so he is eliginle else not eligible
+
+Task-1 Day 2-> WAP to enter day name and check it is weekend or working day
+
+Task-2 Day 2-> WAP to accept any one character and check that entered character is
+upper case, lowercase,digit,special symbol and according to that display proper message 
