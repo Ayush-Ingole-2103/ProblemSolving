@@ -7,3 +7,4 @@ Task-1 Day 2-> WAP to enter day name and check it is weekend or working day
 Task-2 Day 2-> WAP to accept any one character and check that entered character is
 upper case, lowercase,digit,special symbol and according to that display proper message 
 --------------------------------------------------------------------------------------------------------
+
