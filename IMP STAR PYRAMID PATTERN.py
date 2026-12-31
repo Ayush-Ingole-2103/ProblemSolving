@@ -8,3 +8,13 @@ def solve():
         print(spaces + stars)
 if __name__ == "__main__":
     solve()
+      
+
+
+
+
+      
+#OUTPUT 
+#   *
+#  ***
+# *****
