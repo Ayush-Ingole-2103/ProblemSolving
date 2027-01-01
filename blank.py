@@ -140,8 +140,19 @@
 # reversed_dict = {v: k for k, v in dict.items()}
 # print(reversed_dict)
 #Find Common Key-Value Pairs in two Dictionaries:
-dict1 = {"A":1,"B":2,"C":3}
-dict2 = {"A":2,"B":2,"D":5}
-common_items = {k: dict1[k] for k in dict1 if k in dict2 and dict1[k] == dict2[k]}
-print(common_items)
+# dict1 = {"A":1,"B":2,"C":3}
+# dict2 = {"A":2,"B":2,"D":5}
+# common_items = {k: dict1[k] for k in dict1 if k in dict2 and dict1[k] == dict2[k]}
+# print(common_items)
 #----------------------------------------------------------------------------------------------------------
+
+# Read first line: num (N), start, and end
+first_line = input().split()
+num = int(first_line[0])
+start = int(first_line[1])
+end = int(first_line[2])
+
+second_line = input().split()
+distances = []
+for i in range(num):
+    distances.append(int(second_line[i]))
