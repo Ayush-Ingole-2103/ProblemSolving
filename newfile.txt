@@ -1,0 +1,5 @@
+DEBUG:root:This Indicates The Debugging Information
+INFO:root:This Indicates The Important Informational Message
+ERROR:root:This Indicates The Error Message
+WARNING:root:This Indicates The Warning Message information
+CRITICAL:root:This Indicates The Critical Message information
